@@ -3,11 +3,12 @@ title = "Libre sur la route, captif face à la panne"
 date = 2026-10-27
 draft = false
 [taxonomies]
-tags = ["onewheel", "FOSS", "hardware", "fécalismeg"]
+tags = ["onewheel", "FOSS", "hardware", "fécalisme"]
 [extra]
 toc = false
 display_published = true 
 author = "Cætera"
+comment_id = 117519950980273808
 +++
 
 Comme beaucoup, j’aimais bien les sports d’hiver —ça fait presque 10 ans que je n’en ai pas fait.
