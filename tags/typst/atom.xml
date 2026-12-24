@@ -3,7 +3,7 @@
     <title>Mes 2¢</title>
     <link href="https://ced-c.github.io/atom.xml" rel="self"/>
     <link href="https:&#x2F;&#x2F;ced-c.github.io&#x2F;"/>
-    <updated>2026-10-28T19:17:04+0100</updated>
+    <updated>2026-12-24T10:20:58+0100</updated>
     <id>https:&#x2F;&#x2F;ced-c.github.io&#x2F;</id>
 
     
@@ -13,6 +13,87 @@
     
     
         
+        
+            
+            <entry>
+                <title>FrameWork 13 : trois ans plus tard</title>
+                <link href="https:&#x2F;&#x2F;ced-c.github.io&#x2F;blog&#x2F;3-ans-framework13&#x2F;"/>
+                <updated>2026-12-23T00:00:00+0000</updated>
+                <id>https:&#x2F;&#x2F;ced-c.github.io&#x2F;blog&#x2F;3-ans-framework13&#x2F;</id>
+                <content type="html">&amp;lt;h1 id=&amp;quot;trois-ans-de-vie-commune-quelques-fissures-et-toujours-pas-de-divorce&amp;quot;&amp;gt;&amp;lt;em&amp;gt;Trois ans de vie commune, quelques fissures et toujours pas de divorce.&amp;lt;&amp;#x2F;em&amp;gt;&amp;lt;&amp;#x2F;h1&amp;gt;
+&amp;lt;p&amp;gt;On dit que l’amour rend aveugle ; on dit aussi qu’il dure trois ans. Il me semble donc intéressant, maintenant que j’ai retrouvé la vue et la raison, de faire un point sur mon outil de divertissement le plus utilisé : mon ordinateur, un Framework 13 dont je vous parlais déjà &amp;lt;a href=&amp;quot;@&amp;#x2F;blog&amp;#x2F;2-ans-framework13&amp;quot;&amp;gt;l’année dernière&amp;lt;&amp;#x2F;a&amp;gt;.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Je ne vous le cache pas, le constat est un peu moins rose que lors du précédent bilan. Après trois ans d’utilisation intensive, la machine commence à montrer quelques signes de vieillesse. Rien de dramatique, mais suffisamment pour s’interroger sur la durabilité d’un ordinateur que j’avais justement choisi dans l’espoir de le conserver une dizaine d’années.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Et le plus surprenant, c’est que ce ne sont pas vraiment ses performances qui commencent à me poser problème.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;h2 id=&amp;quot;toujours-aussi-agreable-au-quotidien&amp;quot;&amp;gt;Toujours aussi agréable au quotidien&amp;lt;&amp;#x2F;h2&amp;gt;
+&amp;lt;h3 id=&amp;quot;des-performances-largement-suffisantes-ou-presque&amp;quot;&amp;gt;Des performances largement suffisantes… ou presque !&amp;lt;&amp;#x2F;h3&amp;gt;
+&amp;lt;p&amp;gt;Côté performances, rien à redire. Je suis passé d’Ubuntu 24.04 à 26.10 sans difficulté majeure et mon Framework reste parfaitement à la hauteur de mes besoins. Il est même encore plus agréable à utiliser que les ordinateurs auxquels j’ai accès au travail.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Bref, pour mon usage quotidien, je n’ai absolument aucune raison d’en changer.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Ou presque.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Difficile pour le technophile que je suis d’ignorer la vague de l’intelligence artificielle. Je regrète le slop et l’usage qui en est fait mais… ma curiosité de technophile m’avait déjà poussé, l’année dernière, à expérimenter quelques modèles locaux : Qwen, Gemma ou encore Whisper pour la transcription vocale.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Le verdicte : Ça fonctionne, c’est &amp;lt;em&amp;gt;open weight&amp;lt;&amp;#x2F;em&amp;gt;, c’est souverain, sobre, mais c’est lent. Parfois tellement lent que l’intérêt pratique devient discutable.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Le plus frustrant c’est que j’ai raté de peu l’arrivée de nouvelles architectures PC avec mémoire unifiée ; cela permet notamment de partager une quantité importante de mémoire entre le CPU et le GPU, ouvrant des perspectives intéressantes pour l’IA locale.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Framework propose bien de nouvelles cartes mères pour faire évoluer ses machines, mais aucune ne permet aujourd’hui de bénéficier de cette architecture sur mon Framework 13 classique. Il faudrait envisager un changement de machine, notamment vers la gamme Pro, avec un investissement considérable.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Et avec les prix actuels de la RAM, l’exercice devient franchement difficile à justifier. La mémoire nécessaire à certaines configurations coûte désormais presque aussi cher que ce que j’avais payé pour mon ordinateur complet !&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Pour autant, difficile de considérer mon ordinateur comme obsolète. Il répond toujours parfaitement aux besoins pour lesquels je l’ai acheté. C’est simplement qu’en trois ans, de nouveaux usages sont apparus, et avec eux de nouvelles envies. C’est a mon sens le principal enjeu d’un ordinateur qu’on espère conserver dix ans : comment anticiper des besoins qui n’existent pas encore ?&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;h3 id=&amp;quot;une-batterie-qui-tient-bon&amp;quot;&amp;gt;Une batterie qui tient bon&amp;lt;&amp;#x2F;h3&amp;gt;
+&amp;lt;p&amp;gt;L’usure de la batterie avait été l’une de mes premières déceptions. Elle avait perdu assez rapidement environ 10 % de sa capacité initiale, ce qui ne laissait rien présager de bon pour la suite. Un an plus tard, force est de constater que depuis mon dernier bilan, les choses n’ont pratiquement pas bougé. J’ai perdu 2% supplémentaire mais les améliorations de la gestion énergétique semblent compenser cette usure.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Aujourd’hui, je tiens facilement une demi-journée, soit environ 5 à 6 heures, tout en limitant la charge à 90 %.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Ce n’est pas extraordinaire, et j’aimerais pouvoir tenir une journée complète sans me soucier d’une prise électrique, mais c’est acceptable. Peut-être que les nouvelles batteries aves leur plus grande capacité permettraient de s’en approcher. On verra bien quand la mienne faiblira fortement.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Il n’en demeur pas moins qu’après trois ans, retrouver sensiblement la même autonomie qu’un an plus tôt est plutôt une bonne surprise.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;h2 id=&amp;quot;un-probleme-d-esthetique&amp;quot;&amp;gt;Un problème d’esthétique&amp;lt;&amp;#x2F;h2&amp;gt;
+&amp;lt;p&amp;gt;Je ne suis pas très exigent en la matière, du moment que le matériel fait son taff, je suis satisfait, mais je soupçonne que d’autres utilisateurs auraient déjà remplacé plusieurs pièces… Étant des lieux de la bête.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;h3 id=&amp;quot;l-ecran-marque-mais-toujours-vaillant&amp;quot;&amp;gt;L’écran : marqué, mais toujours vaillant&amp;lt;&amp;#x2F;h3&amp;gt;
+&amp;lt;p&amp;gt;Malgré des nettoyages réguliers, l’écran présente désormais des traces qui semblent indélébiles, qui conïncident aux endroits où il entre en contact avec les touches du clavier lorsque l’ordinateur est fermé.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;img src=&amp;quot;https:&amp;#x2F;&amp;#x2F;ced-c.github.io&amp;#x2F;blog&amp;#x2F;3-ans-framework13&amp;#x2F;screen.jpg&amp;quot; alt=&amp;quot;les marques sur l’écran&amp;quot; &amp;#x2F;&amp;gt;&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;C’est un poil pénible.
+Pour autant, ces marques ne gênent pas réellement la visibilité et je continue à utiliser mon écran sans difficulté. On est plus de l’ordre de l’irritant.
+Framework propose un écran de remplacement, voire une version améliorée. Mais pourquoi remplacer un composant qui fonctionne encore parfaitement ?&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Le contour de l’écran, lui aussi, ne vieilit pas bien. J’avais choisi une bordure orange – un peu criarde les rares fois où je regarde un film sur mon ordinateur – mais qui avait le mérite de donner un peu de personnalité à la machine.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;img src=&amp;quot;https:&amp;#x2F;&amp;#x2F;ced-c.github.io&amp;#x2F;blog&amp;#x2F;3-ans-framework13&amp;#x2F;corner.jpg&amp;quot; alt=&amp;quot;Les bordures d’écran&amp;quot; &amp;#x2F;&amp;gt;&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Au bout de deux ans, elle présentait déjà une petite fissure. Après trois ans, l’un des coins commence à lâcher. C’est purement esthétique, mais cela fait tout de même désordre.
+J’y vois presque une excellente excuse pour passer à la version violette translucide qui me rappelle ma gameboy et me fait de l’œil depuis quelque temps. Pour l’instant, ça tient encore. Alors ça restera comme ça.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;h3 id=&amp;quot;le-clavier-toujours-excellent-mais-fragile&amp;quot;&amp;gt;Le clavier : toujours excellent, mais fragile&amp;lt;&amp;#x2F;h3&amp;gt;
+&amp;lt;p&amp;gt;Il faut préciser que je sollicite énormément mon clavier. Je passe pas mal de temps à pianoter, je navigue sur Internet avec Vimium, j’utilise régulièrement le terminal, Vim et Obsidian en mode Vim. J’ai même passé un temps non avouable sur MonkeyType, mais promis, je suis sevré. De manière générale, je cherche à éviter autant que possible de quitter le clavier pour attraper la souris.
+Ajoutez à cela ma &amp;lt;a href=&amp;quot;https:&amp;#x2F;&amp;#x2F;ced-c.github.io&amp;#x2F;blog&amp;#x2F;voyage-ergonomique-3&amp;#x2F;&amp;quot;&amp;gt;disposition Ergo‑L&amp;lt;&amp;#x2F;a&amp;gt;, et vous comprendrez que ma &amp;lt;em&amp;gt;home row&amp;lt;&amp;#x2F;em&amp;gt; est une interface particulièrement sollicitée.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Mais tout de même.
+En trois ans, plusieurs touches ont commencé à montrer des signes de faiblesse.
+J’ai notamment cassé une touche que j’utilise comme touche Entrée, sous le pouce. Plutôt que de remplacer le clavier, j’ai simplement récupéré une touche plus éloignée dont je n’avais pas l’utilité. Il me semble que c’était le Ctrl droit (en rouge 🔴).&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;img src=&amp;quot;https:&amp;#x2F;&amp;#x2F;ced-c.github.io&amp;#x2F;blog&amp;#x2F;3-ans-framework13&amp;#x2F;keyboard.png&amp;quot; alt=&amp;quot;état du clavier&amp;quot; &amp;#x2F;&amp;gt;&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Problème réglé.
+La véritable touche Entrée, et la touche &amp;lt;em&amp;gt;delete&amp;lt;&amp;#x2F;em&amp;gt; pourtant très peu sollicitées, ont également souffert. Je soupçonne mes nettoyages à la microfible et à l’alcool, sans délicatesse pour mes touches, d’avoir contribué au problème. Dans les deux cas, une des attaches a lâché, ce qui la rend désormais la touche un peu branlante (en orange 🟠).&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;C’est la première fois que je rencontre autant de problèmes sur un clavier en si peu de temps. Et pourtant, c’est aussi probablement &amp;lt;strong&amp;gt;le clavier intégré le plus agréable que j’aie jamais utilisé&amp;lt;&amp;#x2F;strong&amp;gt;.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;h3 id=&amp;quot;le-chassis-les-fissures-de-la-jeunesse&amp;quot;&amp;gt;Le châssis : les fissures de la jeunesse ?&amp;lt;&amp;#x2F;h3&amp;gt;
+&amp;lt;p&amp;gt;C’est sans doute le défaut qui m’interpelle le plus sur la qualité de fabrication. Les fines languettes du châssis situées autour des ports USB-C modulaires sont fissurées des deux côtés.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;img src=&amp;quot;https:&amp;#x2F;&amp;#x2F;ced-c.github.io&amp;#x2F;blog&amp;#x2F;3-ans-framework13&amp;#x2F;moules.png&amp;quot; alt=&amp;quot;des fissures sur les modules&amp;quot; &amp;#x2F;&amp;gt;&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Pourtant, je change très rarement la configuration de ces ports. C’est même une fonctionnalité que j’utilise finalement assez peu.
+Je n’ose donc pas imaginer dans quel état pourraient se trouver ces zones sur une machine dont les modules seraient régulièrement échangés.
+C’est esthétique mais ça contraste avec le côté premium des performances.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;J’ai acheté l’un des premiers produits d’une jeune entreprise. Je savais pertinemment que j’essuierais probablement quelques plâtres. Concevoir un ordinateur portable robuste, modulaire, réparable et compétitif n’est certainement pas une mince affaire. Framework a depuis accumulé de l’expérience et développé de nouvelles machines, notamment sa gamme Pro, qui semble devenir la prochaine version de référence pour le 13 pource.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Cette dernière introduit notamment un châssis plus robuste, et donc potentiellement plus durable, même s’il hérite des bordure de la 1e génération qui, comme évoqué plus haut s’use aussi rapidement.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;h2 id=&amp;quot;reparable-durable&amp;quot;&amp;gt;Réparable ≠ durable&amp;lt;&amp;#x2F;h2&amp;gt;
+&amp;lt;p&amp;gt;L’un des principaux arguments de Framework est la réparabilité. On peut remplacer facilement son clavier, son écran, sa batterie, ses ports, et même sa carte mère. Sur ce point, la promesse est tenue. Mais il existe une différence importante entre un ordinateur réparable et un ordinateur durable.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;La réparabilité permet de remplacer ce qui casse. La durabilité permet de ne rien avoir à remplacer en premier lieu.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Et après seulement trois ans, je commence à me demander si Framework n’a pas davantage réussi le premier pari que le second. Heureusement, il est assez facile de chiffrer ce que me coûterait une remise en état.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;table&amp;gt;&amp;lt;thead&amp;gt;&amp;lt;tr&amp;gt;&amp;lt;th&amp;gt;Composant&amp;lt;&amp;#x2F;th&amp;gt;&amp;lt;th&amp;gt;Prix&amp;lt;&amp;#x2F;th&amp;gt;&amp;lt;th&amp;gt;Mon besoin réel&amp;lt;&amp;#x2F;th&amp;gt;&amp;lt;&amp;#x2F;tr&amp;gt;&amp;lt;&amp;#x2F;thead&amp;gt;&amp;lt;tbody&amp;gt;
+&amp;lt;tr&amp;gt;&amp;lt;td&amp;gt;Contour de l’écran&amp;lt;&amp;#x2F;td&amp;gt;&amp;lt;td&amp;gt;55 €&amp;lt;&amp;#x2F;td&amp;gt;&amp;lt;td&amp;gt;À remplacer éventuellement&amp;lt;&amp;#x2F;td&amp;gt;&amp;lt;&amp;#x2F;tr&amp;gt;
+&amp;lt;tr&amp;gt;&amp;lt;td&amp;gt;Clavier&amp;lt;&amp;#x2F;td&amp;gt;&amp;lt;td&amp;gt;45 €&amp;lt;&amp;#x2F;td&amp;gt;&amp;lt;td&amp;gt;Inutile pour l’instant&amp;lt;&amp;#x2F;td&amp;gt;&amp;lt;&amp;#x2F;tr&amp;gt;
+&amp;lt;tr&amp;gt;&amp;lt;td&amp;gt;Écran complet&amp;lt;&amp;#x2F;td&amp;gt;&amp;lt;td&amp;gt;179 €&amp;lt;&amp;#x2F;td&amp;gt;&amp;lt;td&amp;gt;Aucun besoin réel&amp;lt;&amp;#x2F;td&amp;gt;&amp;lt;&amp;#x2F;tr&amp;gt;
+&amp;lt;tr&amp;gt;&amp;lt;td&amp;gt;&amp;lt;strong&amp;gt;Total&amp;lt;&amp;#x2F;strong&amp;gt;&amp;lt;&amp;#x2F;td&amp;gt;&amp;lt;td&amp;gt;&amp;lt;strong&amp;gt;279 €&amp;lt;&amp;#x2F;strong&amp;gt;&amp;lt;&amp;#x2F;td&amp;gt;&amp;lt;td&amp;gt;&amp;lt;strong&amp;gt;55 € pourraient suffire&amp;lt;&amp;#x2F;strong&amp;gt;&amp;lt;&amp;#x2F;td&amp;gt;&amp;lt;&amp;#x2F;tr&amp;gt;
+&amp;lt;&amp;#x2F;tbody&amp;gt;&amp;lt;&amp;#x2F;table&amp;gt;
+&amp;lt;p&amp;gt;Pour environ 100 €, je pourrais remplacer le contour de l’écran et le clavier, et retrouver une machine en bien meilleur état visuellement. En ajoutant un écran neuf, la facture grimperait à près de 280 € pour un rendu impécable ou presque. Rapporté aux trois années d’utilisation, cela représenterait environ &amp;lt;strong&amp;gt;30 à 100 € par an d’entretien&amp;lt;&amp;#x2F;strong&amp;gt;, pour conserver une machine dont les performances restent identiques. Ce n’est pas négligeable, mais ce n’est pas non plus délirant.
+Surtout lorsqu’on compare cette somme au prix d’un ordinateur neuf. Mais en étant honnête avec moi-même, je n’ai pas réellement besoin de remplacer ces composants.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;L’écran fonctionne. Le clavier à trop de touche pour un utilisateur d’Ergo‑L (j’en ai donc encore un certain nombre de remplacement), et les fissures du châssis ne m’empêchent absolument pas d’utiliser la machine —elle ne se voient même pas à l’usage.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;À ce jour, mon coût réel de réparation reste donc de zéro euro.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;h2 id=&amp;quot;encore-sept-ans-ensemble&amp;quot;&amp;gt;Encore sept ans ensemble ?&amp;lt;&amp;#x2F;h2&amp;gt;
+&amp;lt;p&amp;gt;C’était mon ambition initiale : conserver cet ordinateur pendant dix ans. Après trois ans, est-ce toujours réaliste ? Je ne sais pas. Je ne pense pas. D’un côté, les performances restent largement suffisantes pour mon quotidien. De l’autre, l’évolution rapide de l’informatique, notamment autour de l’IA locale, de la mémoire unifiée, et les nouvelles architectures (coucou risk-V) rendent difficile toute projection à sept ans.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Sans parler des pénuries et des fluctuations du prix de la RAM, qui compliquent encore les perspectives d’évolution.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Deux années supplémentaires me semblent tout à fait envisageables, dont au moins une sans changer le moindre composant. Et c’est déjà une perspective plutôt rassurante. Finalement, après trois ans de vie commune, mon Framework 13 n’est plus tout à fait l’objet idéal que j’appelais de mes vœux pieux au départ.
+Il a quelques rides, plusieurs fissures, des touches qui tiennent plus ou moins bien en place et un écran qui porte les traces de nos nombreuses heures passées ensemble.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Je suis un peu déçu par la qualité de certains matériaux, mais pas par le concept. Je savais que j’achetais un produit jeune, avec les imperfections que cela pouvait impliquer. Et je continue à penser que la possibilité de réparer et de faire évoluer son ordinateur est une excellente idée.&amp;lt;&amp;#x2F;p&amp;gt;
+&amp;lt;p&amp;gt;Simplement, j’aimerais que cette réparabilité reste une possibilité à mon initiative plutôt qu’une nécessité imposé par la qualité.&amp;lt;&amp;#x2F;p&amp;gt;
+</content>
+            </entry>
+            
         
             
             <entry>
