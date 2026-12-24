@@ -3,13 +3,13 @@ title = "FrameWork 13 : trois ans plus tard"
 date = 2026-12-23
 draft = false
 [taxonomies]
-tags = ["computer", "hardware", "linux"]
+tags = ["computer", "hardware", "linux", "FrameWork"]
 [extra]
 toc = false
 display_published = true 
 author = "Cætera"
 cover = "framework13.jpg"
-comment_id = ""
+comment_id = "117840612456985934"
 +++
 
 
@@ -91,7 +91,7 @@ C'est la première fois que je rencontre autant de problèmes sur un clavier en 
 
 C'est sans doute le défaut qui m'interpelle le plus sur la qualité de fabrication. Les fines languettes du châssis situées autour des ports USB-C modulaires sont fissurées des deux côtés.
 
-![des fissures sur les modules](moules.png)
+![des fissures sur les modules](modules.png)
 
 Pourtant, je change très rarement la configuration de ces ports. C'est même une fonctionnalité que j'utilise finalement assez peu.
 Je n'ose donc pas imaginer dans quel état pourraient se trouver ces zones sur une machine dont les modules seraient régulièrement échangés.
@@ -135,3 +135,7 @@ Il a quelques rides, plusieurs fissures, des touches qui tiennent plus ou moins 
 Je suis un peu déçu par la qualité de certains matériaux, mais pas par le concept. Je savais que j'achetais un produit jeune, avec les imperfections que cela pouvait impliquer. Et je continue à penser que la possibilité de réparer et de faire évoluer son ordinateur est une excellente idée.
 
 Simplement, j'aimerais que cette réparabilité reste une possibilité à mon initiative plutôt qu'une nécessité imposé par la qualité.
+
+
+
+
