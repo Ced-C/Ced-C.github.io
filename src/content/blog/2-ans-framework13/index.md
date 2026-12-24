@@ -3,7 +3,7 @@ title = "FrameWork 13 : deux ans plus tard"
 date = 2025-09-09
 draft = false
 [taxonomies]
-tags = ["computer", "hardware", "linux"]
+tags = ["computer", "hardware", "linux", "FrameWork"]
 [extra]
 toc = false
 display_published = true 

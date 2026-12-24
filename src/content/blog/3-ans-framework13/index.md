@@ -8,6 +8,7 @@ tags = ["computer", "hardware", "linux"]
 toc = false
 display_published = true 
 author = "Cætera"
+cover = "framework13.jpg"
 comment_id = ""
 +++
 
@@ -58,11 +59,15 @@ Je ne suis pas très exigent en la matière, du moment que le matériel fait son
 ### L'écran : marqué, mais toujours vaillant
 Malgré des nettoyages réguliers, l'écran présente désormais des traces qui semblent indélébiles, qui conïncident aux endroits où il entre en contact avec les touches du clavier lorsque l'ordinateur est fermé.
 
+![les marques sur l’écran](screen.jpg)
+
 C’est un poil pénible. 
 Pour autant, ces marques ne gênent pas réellement la visibilité et je continue à utiliser mon écran sans difficulté. On est plus de l’ordre de l’irritant. 
 Framework propose un écran de remplacement, voire une version améliorée. Mais pourquoi remplacer un composant qui fonctionne encore parfaitement ?
 
 Le contour de l'écran, lui aussi, ne vieilit pas bien. J'avais choisi une bordure orange – un peu criarde les rares fois où je regarde un film sur mon ordinateur – mais qui avait le mérite de donner un peu de personnalité à la machine.
+
+![Les bordures d’écran](corner.jpg)
 
 Au bout de deux ans, elle présentait déjà une petite fissure. Après trois ans, l'un des coins commence à lâcher. C'est purement esthétique, mais cela fait tout de même désordre.
 J'y vois presque une excellente excuse pour passer à la version violette translucide qui me rappelle ma gameboy et me fait de l'œil depuis quelque temps. Pour l'instant, ça tient encore. Alors ça restera comme ça.
@@ -73,16 +78,20 @@ Ajoutez à cela ma [disposition Ergo‑L](@/blog/voyage-ergonomique-3/index.md),
 
 Mais tout de même.
 En trois ans, plusieurs touches ont commencé à montrer des signes de faiblesse.
-J'ai notamment cassé une touche que j'utilise comme touche Entrée, sous le pouce. Plutôt que de remplacer le clavier, j'ai simplement récupéré une touche plus éloignée dont je n'avais pas l'utilité. Il me semble que c'était le Ctrl droit.
+J'ai notamment cassé une touche que j'utilise comme touche Entrée, sous le pouce. Plutôt que de remplacer le clavier, j'ai simplement récupéré une touche plus éloignée dont je n'avais pas l'utilité. Il me semble que c'était le Ctrl droit (en rouge 🔴).
+
+![état du clavier](keyboard.png)
 
 Problème réglé.
-La véritable touche Entrée, et la touche _delete_ pourtant très peu sollicitées, ont également souffert. Cette fois, je soupçonne mes nettoyages à la microfible et à l'alcool, sans délicatesse pour mes touches, d'avoir contribué au problème. Dans les deux cas, une des attaches a lâché, ce qui la rend désormais la touche un peu branlante.
+La véritable touche Entrée, et la touche _delete_ pourtant très peu sollicitées, ont également souffert. Je soupçonne mes nettoyages à la microfible et à l'alcool, sans délicatesse pour mes touches, d'avoir contribué au problème. Dans les deux cas, une des attaches a lâché, ce qui la rend désormais la touche un peu branlante (en orange 🟠).
 
 C'est la première fois que je rencontre autant de problèmes sur un clavier en si peu de temps. Et pourtant, c'est aussi probablement **le clavier intégré le plus agréable que j'aie jamais utilisé**.
 
 ### Le châssis : les fissures de la jeunesse ?
 
 C'est sans doute le défaut qui m'interpelle le plus sur la qualité de fabrication. Les fines languettes du châssis situées autour des ports USB-C modulaires sont fissurées des deux côtés.
+
+![des fissures sur les modules](moules.png)
 
 Pourtant, je change très rarement la configuration de ces ports. C'est même une fonctionnalité que j'utilise finalement assez peu.
 Je n'ose donc pas imaginer dans quel état pourraient se trouver ces zones sur une machine dont les modules seraient régulièrement échangés.
